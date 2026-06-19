@@ -1,0 +1,47 @@
+name: 🏗️ Infrastructure
+description: Environment setup, deployments, automation, and platform changes
+type: Infrastructure
+body:
+    - type: markdown
+      attributes:
+          value: >
+              **This template is reserved for organization members.** Issues are for specific,
+              well-defined tasks that are ready to be worked on. If you want to propose or discuss
+              something, open a discussion instead.
+    - id: description
+      type: textarea
+      attributes:
+          label: Description
+          description: >
+              Describe the change needed, why it is required, and what impact it will have on the
+              system.
+      validations:
+          required: true
+    - id: affected-components
+      type: textarea
+      attributes:
+          label: Affected Components
+          description: >
+              Describe which environments, services, or parts of the infrastructure will be
+              impacted by this change.
+      validations:
+          required: true
+    - id: priority
+      type: dropdown
+      attributes:
+          label: Priority
+          description: How urgent is this issue?
+          options:
+              - Urgent
+              - High
+              - Medium
+              - Low
+      validations:
+          required: true
+    - id: additional-context
+      type: textarea
+      attributes:
+          label: Additional Context
+          description: >
+              Add any other relevant information, diagrams, references, or examples that may assist
+              in completing this issue.

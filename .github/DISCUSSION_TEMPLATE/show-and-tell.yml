@@ -1,0 +1,21 @@
+body:
+    - type: markdown
+      attributes:
+          value: >
+              Share something you have built, discovered, or want to highlight with the community.
+    - id: description
+      type: textarea
+      attributes:
+          label: Description
+          description: >
+              Describe what you are sharing and why it may be interesting or useful to others.
+              Include any relevant links, such as repositories, demos, blog posts, or documentation.
+      validations:
+          required: true
+    - id: additional-context
+      type: textarea
+      attributes:
+          label: Additional Context
+          description: >
+              Add any other relevant information, links, or examples you would like to share with
+              the community.

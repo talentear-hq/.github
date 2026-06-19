@@ -1,0 +1,38 @@
+name: ✨ Enhancement
+description: A change that adds extra value to an existing feature
+type: Enhancement
+body:
+    - type: markdown
+      attributes:
+          value: >
+              **This template is reserved for organization members.** Issues are for specific,
+              well-defined tasks that are ready to be worked on. If you want to propose or discuss
+              something, open a discussion instead.
+    - id: description
+      type: textarea
+      attributes:
+          label: Description
+          description: >
+              Describe what needs to be changed, why it matters, and what conditions must be met to
+              consider it complete.
+      validations:
+          required: true
+    - id: priority
+      type: dropdown
+      attributes:
+          label: Priority
+          description: How urgent is this issue?
+          options:
+              - Urgent
+              - High
+              - Medium
+              - Low
+      validations:
+          required: true
+    - id: additional-context
+      type: textarea
+      attributes:
+          label: Additional Context
+          description: >
+              Add any other relevant information, screenshots, mockups, references, or examples that
+              may assist in completing this issue.

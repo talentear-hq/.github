@@ -1,0 +1,46 @@
+name: 🧪 Testing
+description: Tasks for building and maintaining automated tests (unit, integration, end-to-end)
+type: Testing
+body:
+    - type: markdown
+      attributes:
+          value: >
+              **This template is reserved for organization members.** Issues are for specific,
+              well-defined tasks that are ready to be worked on. If you want to propose or discuss
+              something, open a discussion instead.
+    - id: description
+      type: textarea
+      attributes:
+          label: Description
+          description: >
+              Describe what needs to be tested, why these tests are needed, and what risks or gaps
+              in coverage they address.
+      validations:
+          required: true
+    - id: test-scope
+      type: textarea
+      attributes:
+          label: Test Scope
+          description: >
+              Describe which features, modules, or issues will be covered by this work.
+      validations:
+          required: true
+    - id: priority
+      type: dropdown
+      attributes:
+          label: Priority
+          description: How urgent is this issue?
+          options:
+              - Urgent
+              - High
+              - Medium
+              - Low
+      validations:
+          required: true
+    - id: additional-context
+      type: textarea
+      attributes:
+          label: Additional Context
+          description: >
+              Add any other relevant information, references, or examples that may assist in
+              completing this issue.

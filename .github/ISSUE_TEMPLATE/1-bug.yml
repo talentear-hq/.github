@@ -1,0 +1,99 @@
+name: 🐞 Bug
+description: Unexpected behavior that prevents expected functionality
+type: Bug
+body:
+    - type: markdown
+      attributes:
+          value: >
+              Issues are used to report specific, reproducible problems. If you have a question or
+              would like to suggest something, open a discussion instead.
+    - id: description
+      type: textarea
+      attributes:
+          label: Description
+      validations:
+          required: true
+    - id: steps-to-reproduce
+      type: textarea
+      attributes:
+          label: Steps to Reproduce
+      validations:
+          required: true
+    - id: reproducibility
+      type: dropdown
+      attributes:
+          label: Reproducibility
+          options:
+              - Always
+              - Sometimes
+              - Rarely
+      validations:
+          required: true
+    - id: expected-behavior
+      type: textarea
+      attributes:
+          label: Expected Behavior
+      validations:
+          required: true
+    - id: actual-behavior
+      type: textarea
+      attributes:
+          label: Actual Behavior
+      validations:
+          required: true
+    - id: version
+      type: input
+      attributes:
+          label: Version
+          description: Commit hash or release number.
+      validations:
+          required: true
+    - id: environment
+      type: textarea
+      attributes:
+          label: Environment
+          description: >
+              Provide relevant details about your environment (e.g., Node.js and package manager
+              versions, OS, browser, hardware, date, timezone, or the deployment environment).
+    - id: regression
+      type: dropdown
+      attributes:
+          label: Did this work in a previous version?
+          options:
+              - "Yes"
+              - "No"
+              - Not Sure
+      validations:
+          required: true
+    - id: priority
+      type: dropdown
+      attributes:
+          label: Priority
+          description: How urgent is this issue?
+          options:
+              - Urgent
+              - High
+              - Medium
+              - Low
+      validations:
+          required: true
+    - id: severity
+      type: dropdown
+      attributes:
+          label: Severity
+          description: What is the impact of this bug, regardless of its urgency?
+          options:
+              - Critical
+              - Moderate
+              - Normal
+              - Minor
+      validations:
+          required: true
+    - id: additional-context
+      type: textarea
+      attributes:
+          label: Additional Context
+          description: >
+              Provide any extra information that helps reproduce or diagnose the issue. For example:
+              logs, screenshots, recordings, stack traces, minimal reproducible example, or links to
+              related resources.

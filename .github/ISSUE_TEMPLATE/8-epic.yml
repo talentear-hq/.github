@@ -1,0 +1,31 @@
+name: 🎯 Epic
+description: A group of related functional issues aligned with a common goal
+type: Epic
+body:
+    - type: markdown
+      attributes:
+          value: >
+              **This template is reserved for organization members.** Issues are for specific,
+              well-defined tasks that are ready to be worked on. If you want to propose or discuss
+              something, open a discussion instead.
+    - type: markdown
+      attributes:
+          value: >
+              Epics cannot have a parent issue. Their children must be functional issues (Bug,
+              Feature, Enhancement, etc.), not Task issues.
+    - id: description
+      type: textarea
+      attributes:
+          label: Description
+          description: >
+              Describe the goal of this epic, why it matters, and the high-level conditions that
+              must be met to consider it complete.
+      validations:
+          required: true
+    - id: additional-context
+      type: textarea
+      attributes:
+          label: Additional Context
+          description: >
+              Add any other relevant information, references, or examples that may assist in
+              planning this epic.

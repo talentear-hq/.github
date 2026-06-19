@@ -1,0 +1,26 @@
+body:
+    - type: markdown
+      attributes:
+          value: >
+              If you have found a bug, open an issue instead.
+    - id: description
+      type: textarea
+      attributes:
+          label: Description
+          description: Describe your question or goal.
+      validations:
+          required: true
+    - id: prior-attempts
+      type: textarea
+      attributes:
+          label: Prior Attempts
+          description: >
+              Describe what you have already attempted, including any documentation or resources
+              you have consulted.
+    - id: additional-context
+      type: textarea
+      attributes:
+          label: Additional Context
+          description: >
+              Add any other relevant information, screenshots, or examples that may help answer
+              your question.

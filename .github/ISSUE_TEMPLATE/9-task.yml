@@ -1,0 +1,29 @@
+name: 📋 Task
+description: A smaller actionable step that is part of a parent functional issue
+type: Task
+body:
+    - type: markdown
+      attributes:
+          value: >
+              **This template is reserved for organization members.** Issues are for specific,
+              well-defined tasks that are ready to be worked on. If you want to propose or discuss
+              something, open a discussion instead.
+    - type: markdown
+      attributes:
+          value: >
+              Tasks must have a functional issue as their parent (link it via sub-issues).
+              Tasks cannot have child issues.
+    - id: description
+      type: textarea
+      attributes:
+          label: Description
+          description: >
+              Describe what needs to be done and what conditions must be met to consider it
+              complete.
+    - id: additional-context
+      type: textarea
+      attributes:
+          label: Additional Context
+          description: >
+              Add any other relevant information, references, or examples that may assist in
+              completing this task.

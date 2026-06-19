@@ -1,0 +1,34 @@
+labels: ["needs triage"]
+body:
+    - type: markdown
+      attributes:
+          value: >
+              Feature requests are discussed here before becoming issues. If accepted, an issue will
+              be opened to implement it.
+    - id: problem
+      type: textarea
+      attributes:
+          label: Problem
+          description: >
+              Describe the problem or limitation you are facing. Focus on the need, not the
+              solution.
+      validations:
+          required: true
+    - id: proposed-solution
+      type: textarea
+      attributes:
+          label: Proposed Solution
+          description: Describe what a solution might look like.
+    - id: alternatives
+      type: textarea
+      attributes:
+          label: Alternatives Considered
+          description: >
+              Describe any alternative solutions or workarounds you have considered.
+    - id: additional-context
+      type: textarea
+      attributes:
+          label: Additional Context
+          description: >
+              Add any other relevant information, screenshots, references, or examples that may
+              assist in evaluating this request.
