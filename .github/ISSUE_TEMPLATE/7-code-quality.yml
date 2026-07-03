@@ -22,18 +22,6 @@ body:
           label: Affected Components
           description: >
               Describe which parts of the codebase will be impacted by this change.
-    - id: priority
-      type: dropdown
-      attributes:
-          label: Priority
-          description: How urgent is this issue?
-          options:
-              - Urgent
-              - High
-              - Medium
-              - Low
-      validations:
-          required: true
     - id: additional-context
       type: textarea
       attributes:

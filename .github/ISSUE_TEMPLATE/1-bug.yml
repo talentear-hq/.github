@@ -65,30 +65,6 @@ body:
               - Not Sure
       validations:
           required: true
-    - id: priority
-      type: dropdown
-      attributes:
-          label: Priority
-          description: How urgent is this issue?
-          options:
-              - Urgent
-              - High
-              - Medium
-              - Low
-      validations:
-          required: true
-    - id: severity
-      type: dropdown
-      attributes:
-          label: Severity
-          description: What is the impact of this bug, regardless of its urgency?
-          options:
-              - Critical
-              - Moderate
-              - Normal
-              - Minor
-      validations:
-          required: true
     - id: additional-context
       type: textarea
       attributes:
