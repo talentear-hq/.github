@@ -26,18 +26,6 @@ body:
               impacted by this change.
       validations:
           required: true
-    - id: priority
-      type: dropdown
-      attributes:
-          label: Priority
-          description: How urgent is this issue?
-          options:
-              - Urgent
-              - High
-              - Medium
-              - Low
-      validations:
-          required: true
     - id: additional-context
       type: textarea
       attributes:
