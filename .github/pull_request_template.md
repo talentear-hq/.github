@@ -1,16 +1,11 @@
-## Description
+## What changed
 
-Describe what this PR does, the problem it solves, or the improvement it introduces.
+<!-- Summarize the change and call out any impact reviewers should know about. -->
 
-## Additional Context
+## Why
 
-Include any relevant information such as testing steps, how to verify changes, or other context that would help reviewers.
+<!-- Explain the problem or goal. Link an existing issue or discussion if it provides context. -->
 
-## Checklist
+## Verification
 
-- [ ] I have read `CONTRIBUTING.md` and followed the workflow.
-- [ ] PR is linked to an issue.
-- [ ] PR title follows [Conventional Commits](https://www.conventionalcommits.org/).
-- [ ] Tests are added/updated when applicable.
-- [ ] Documentation is added/updated when applicable.
-- [ ] All CI checks pass.
+<!-- Describe the checks you ran and their results. Mention any relevant checks you could not run. -->

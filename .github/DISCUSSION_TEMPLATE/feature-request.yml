@@ -3,8 +3,7 @@ body:
     - type: markdown
       attributes:
           value: >
-              Feature requests are discussed here before becoming issues. If accepted, an issue will
-              be opened to implement it.
+              Propose a feature or improvement and explain why it would help.
     - id: problem
       type: textarea
       attributes:

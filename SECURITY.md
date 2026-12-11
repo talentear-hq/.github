@@ -1,8 +1,8 @@
-# Security Policy
+# Security policy
 
-## Reporting Security Issues
+## Reporting security issues
 
-To report a security issue, use the GitHub Security Advisory "Report a vulnerability" tab in this repository.
+If private vulnerability reporting is enabled, go to the affected repository's Security tab, open Advisories, and select "Report a vulnerability".
 
 Do not report security vulnerabilities through public issues, pull requests, or discussions.
 
