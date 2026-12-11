@@ -2,7 +2,7 @@
 
 This document defines how we use GitHub for project management across the organization.
 
-It is intentionally process-focused. Technical implementation rules belong to each repository's own `CONTRIBUTING.md`.
+See each repository's `DEVELOPMENT.md` for its technical workflow and validation steps, when available.
 
 ## Discussions
 
@@ -17,11 +17,13 @@ Typical uses:
 - Announcements.
 - General topics.
 
-When requirements become clear and actionable, convert the outcome into an issue.
+Once a discussion reaches a decision, open a pull request directly if the change is small and ready to review. Open an issue when the outcome needs to be prioritized, assigned, broken down, or tracked separately. Link the discussion from the pull request or issue and summarize the decision there.
 
 ## Issues
 
-Use issues only for clear, actionable work.
+Use issues to track clear, actionable work. If several pull requests contribute to an issue, link them and close the issue when its scope is complete.
+
+To draft an issue with an assistant, use the [issue drafting prompt](https://github.com/talentear-hq/.github/blob/main/PROMPTS.md#draft-an-issue).
 
 Issue types:
 
@@ -64,15 +66,11 @@ After public release, milestones are optional and should only be used when they 
 
 ### Branch naming recommendation
 
-Use `<issue-id>-<short-description>`.
+Use a short, descriptive branch name. When a branch addresses an existing issue, you can use `<issue-id>-<short-description>`.
 
-This improves traceability and makes parallel work easier to manage.
+### PR description
 
-### PRs must be linked to an issue
-
-Every PR should be linked to an issue.
-
-This ensures the change responds to an approved need and keeps historical context.
+Explain what changed, why it matters, and how you verified it. Mention any relevant checks you could not run. Link an existing issue or discussion when it provides context. An issue is optional.
 
 ### Semantic versioning and PR titles
 
