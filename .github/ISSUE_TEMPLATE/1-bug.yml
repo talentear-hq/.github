@@ -27,6 +27,7 @@ body:
               - Always
               - Sometimes
               - Rarely
+          default: 0 # "Always"
       validations:
           required: true
     - id: expected-behavior
@@ -63,6 +64,7 @@ body:
               - "Yes"
               - "No"
               - Not Sure
+          default: 2 # "Not Sure"
       validations:
           required: true
     - id: additional-context
