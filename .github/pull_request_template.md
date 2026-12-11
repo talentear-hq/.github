@@ -2,7 +2,7 @@
 
 Describe what this PR does, the problem it solves, or the improvement it introduces.
 
-## Additional Context
+## Additional context
 
 Include any relevant information such as testing steps, how to verify changes, or other context that would help reviewers.
 

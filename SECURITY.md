@@ -1,6 +1,6 @@
-# Security Policy
+# Security policy
 
-## Reporting Security Issues
+## Reporting security issues
 
 To report a security issue, use the GitHub Security Advisory "Report a vulnerability" tab in this repository.
 

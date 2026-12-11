@@ -56,11 +56,11 @@ Use a single shared organization project to prioritize and track work across rep
 
 ## Milestones
 
-Use milestones for major phases (for example MVP, Public Release).
+Use milestones for major phases (for example MVP, public release).
 
 After public release, milestones are optional and should only be used when they add clear value.
 
-## Pull Requests
+## Pull requests
 
 ### Branch naming recommendation
 
@@ -74,7 +74,7 @@ Every PR should be linked to an issue.
 
 This ensures the change responds to an approved need and keeps historical context.
 
-### Semantic Versioning and PR titles
+### Semantic versioning and PR titles
 
 Repositories follow semantic versioning.
 
