@@ -17,6 +17,7 @@
 	"files.trimTrailingWhitespace": true,
 
 	"yaml.schemas": {
+		"https://www.schemastore.org/github-discussion.json": ".github/DISCUSSION_TEMPLATE/*.yml",
 		"https://www.schemastore.org/github-issue-config.json": ".github/ISSUE_TEMPLATE/config.yml",
 		"https://www.schemastore.org/github-issue-forms.json": ".github/ISSUE_TEMPLATE/*-*.yml"
 	}
