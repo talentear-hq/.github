@@ -29,7 +29,7 @@
 	},
 	"devDependencies": {
 		"@eslint/markdown": "^9.0.0",
-		"ajv": "^8.20.0",
+		"ajv": "^8.21.0",
 		"eslint": "^10.17.0",
 		"eslint-plugin-markdown-preferences": "^0.44.0",
 		"eslint-plugin-yml": "^3.10.1",
